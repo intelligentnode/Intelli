@@ -182,6 +182,9 @@ Check out the [MCP Calculator Demo](sample/http_mcp) for sample how to create an
 ## MCP DataFrame Demo
 Check out the [MCP DataFrame Demo](sample/http_dataframe_mcp) for an example of how to serve dataframes as MCP servers and utilize them within Intelli flows, enabling integration with AI models.
 
+## Floo MCP Demo
+Check out the [Floo MCP Demo](sample/floo_mcp) for an example of connecting an Intelli flow to a remote MCP server: Floo, a platform for building and running production web apps with your agent, at https://api.getfloo.com/mcp using a FLOO_KEY bearer header.
+
 ```python
 # creating chatbot with the intellinode one key
 bot = Chatbot(YOUR_OPENAI_API_KEY, "openai", {"one_key": YOUR_ONE_KEY})
