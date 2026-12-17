@@ -4,7 +4,9 @@
 
 <p align="center">
 
-<img src="https://static.pepy.tech/personalized-badge/intelli?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=downloads" />
+<a href="https://clickpy.clickhouse.com/dashboard/intelli" alt="Downloads">
+    <img src="https://img.shields.io/pepy/dt/intelli?style=flat-square&color=007ec6" />
+</a>
 
 <a href="https://pypi.org/project/intelli/" alt="PyPI version">
     <img src="https://img.shields.io/pypi/v/intelli?style=flat-square&color=007ec6" />
